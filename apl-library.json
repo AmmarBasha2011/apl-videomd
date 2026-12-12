@@ -1,0 +1,20 @@
+{
+  "name": "videomd",
+  "package": "videomd",
+  "version": "1.0.0",
+  "title": "مكتبة videomd للغة APL",
+  "description": "مكتبة videomd للغة APL. كلمات عربية للغة APL تلف حزمة videomd.",
+  "entry": "videomd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "videomd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "videomd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-videomd"
+}
